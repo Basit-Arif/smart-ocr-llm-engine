@@ -1,5 +1,7 @@
 ## Smart OCR LLM Engine
 
+![Smart OCR LLM Engine Thumbnail](thumbnail.png)
+
 ### Overview
 
 **Smart OCR LLM Engine** is a FastAPI-based microservice that:
