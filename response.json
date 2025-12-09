@@ -1,0 +1,33 @@
+{
+  "result": {
+    "file_name": "79-Asad.pdf",
+    "ocr_raw_text": "POWERPLUS\n\nGENERATORS\n\nCOMPANY DETAILS\n\nCompany Name: Power Plus®\nAddress: Plot No 44 Block 9 Clifton\nnear gizri, Karachi\n\nPhone No: 0324-2586315\n\nEmail: info@powerplusgenerators.com.pk\n\nS.no Product Description\n1 6020 China\n2 S6700H\n\nPrint date 2025-07-12\n\nInvoice no: 79\nDate: 2025-07-12\n\nINVOICE TO:\n\nAsad Shah\n\nCustomer Id : 2\n\nAdress: Peshawar\n\nPhone No: 03329202976\n\nProduct code\n4\n19\n\nEmail:\n\nQTY _Unit Price Amount\n3.00 22000.00 66000.00\n2.00 9000.00 18000.00\n\nTotal Amount: 84000.00\nAmount Paid: 0.00\nRemaining Amount: 84000.00\n\nTHANK YOU FOR YOUR BUSINESS\nIf you have questions about this Invoice, Contact: Abdul Basit at 03242586315 or info@powerplusgenerators.com.pk\n",
+    "invoice": {
+      "invoice_number": "79",
+      "invoice_date": "2025-07-12",
+      "due_date": "",
+      "vendor": "Power Plus®",
+      "customer": "Asad Shah",
+      "items": [
+        {
+          "name": "6020 China",
+          "qty": 3,
+          "price": 22000,
+          "total": 66000
+        },
+        {
+          "name": "S6700H",
+          "qty": 2,
+          "price": 9000,
+          "total": 18000
+        }
+      ],
+      "totals": {
+        "subtotal": 84000,
+        "tax": 0,
+        "grand_total": 84000
+      }
+    },
+    "status": "success"
+  }
+}
