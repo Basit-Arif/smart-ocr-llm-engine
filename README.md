@@ -10,6 +10,15 @@
 
 This is useful for automating invoice processing, data entry, and financial workflows.
 
+### Where this project can be used
+
+This project is ideal anywhere you need to turn invoice files into structured data automatically, for example:
+
+- **Accounting and bookkeeping systems**: auto-extract invoice data into your accounting software or ERP.
+- **Expense management tools**: let users upload invoices/receipts and store clean JSON instead of manual entry.
+- **Back-office automation**: batch process vendor/customer invoices and feed the results into databases or workflows.
+- **APIs and integrations**: use this service as a backend microservice behind web apps, internal tools, or RPA flows.
+
 ### Tech Stack
 
 - **Backend**: `FastAPI`
